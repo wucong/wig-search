@@ -1,0 +1,19 @@
+{
+  "name": "wig-search",
+  "version": "1.0.0",
+  "description": "OpenClaw agent for automated wig e-commerce product search, price comparison, and review analysis",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "openclaw": "latest"
+  },
+  "agent": {
+    "soul": "./SOUL.md",
+    "category": "e-commerce",
+    "tags": ["wig", "hair-extension", "e-commerce", "price-comparison", "product-search"],
+    "platforms": ["amazon", "aliexpress", "temu", "ebay", "shein"],
+    "language": "zh-CN"
+  }
+}
